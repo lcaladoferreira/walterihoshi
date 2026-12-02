@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T11:49:48",
+ "atualizado_em": "2026-12-02T09:04:57",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -628,61 +628,6 @@
    "tema_proposto": null,
    "municipio_proposto": "marilia",
    "coletado_em": "2026-09-25"
-  },
-  {
-   "id": "clip-916dd65d552997f4",
-   "data": "2026-09-01",
-   "titulo": "Ihoshi ajuda Marília a conquistar R$ 36 milhões para ciclovia, recapeamento e parque - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2NTTFRTbGZSWFdadXlSY3ROYklPYV9zbTVOcEpRRW9LZnVCT1RYZ3NMTlhLYk9lSWJiWGRUbWVKdTh2SEJ0UzU5WW1FZmduYU12SGFMdU5qdVFLVnE1UEFjUlNzVkZ2VEw5WW12bWVpaVJXa0oydDZUVFBkSk51Y3JBWFhIc0JCTjBUVklaRExhRTRucm1fOXEtUTFTbDRwZnA5allaMXBVTDhfVTBSM3VhUDBvbzVpRjJJVUIxS1ZoVHJqVldvUzRfUDBESHY5am53?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-e3db64b0d36dff77",
-   "data": "2026-08-30",
-   "titulo": "Walter Ihoshi, PSD, veja o número do candidato a Deputado Federal em São Paulo - Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUMtOEc1UnJhNzEzUklLMnhoVjRqQlFqSHA0X0ZFY2MtRlRYWmE4VW85X2hpVlRDaUFWWHNoc1VHZXkwSF9OdEVSNU43aThCeHQzRmJZS0UwY3B5UFFmMHBGeWUzeW96aWtHcUxCTFhDQ0Iya09GUnVhWHNPOVlXVk96bWVpVV9DeXF0TGl1U2tTWHVZNDBpb1RfSHRRN3Q4UmlXTEtYaGw?oc=5",
-   "fonte": "Rádio Itatiaia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "sao-paulo",
-   "coletado_em": "2026-09-27"
-  },
-  {
-   "id": "clip-ce66f3f3705d2a7f",
-   "data": "2026-08-30",
-   "titulo": "Walter Ihoshi Candidato a Deputado Federal em São Paulo nas eleições 2026 - g1.globo.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYTR0OWtSbW9uazlqZXJRT0llN3RvYlZaSHR3eHJ5TGVQSTZJb19VUFl2SVFTdjZ4MTZSVEpNOWxKVVZXbjJ5NVhvRjlQazlBRW1TMDYxM0tXNFZ1RWVwUzU1bVMyMzNQZDNmWFo2MmcxWDE5WW9xX1FmTDdvSWU4NGdrdEQzRE16Q0k1c2NsT0pQWEQxLW0yLWNpcUFxNnZXV2xBaFIwRlg?oc=5",
-   "fonte": "g1.globo.com",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "sao-paulo",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-e6fb70aed6b2e9af",
-   "data": "2026-08-30",
-   "titulo": "WALTER IHOSHI - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVEk0YV9NNVlPUGd0NGZtejNOYlNabEFOeEpvbnNKbmQ3a3hXTGcxTzJidFJFV1dXTTBXaDYzOWxzUDFIelR6UWtJUnJ1OTZYWlZzUWJWZHNUS2ZwVEE0cFltdUhWUlN6YmwzSGhRMmQ1bk9JVVNoUGtVdjB6c1NrYVJsbmJ1OEFINGJIZDhCczlqVHJMM2hJR0lHSzFyZw?oc=5",
-   "fonte": "CNN Brasil",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": null,
-   "coletado_em": "2026-09-25"
-  },
-  {
-   "id": "clip-3468be7003db34d2",
-   "data": "2026-08-30",
-   "titulo": "Maioria dos deputados mais votados de fora ignorou Marília após eleição - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjhjWVgwQklLNGhVeHVnblF2QWZMNG5lajlzQ1pwbmdVdUxybTZqaFNxUXRPNmI1TGtyd24zdGxjeGR2czA2ZUxGWDNzNFlSamNJa2d6R01vQldNaVBaLWNlcFZQOWJYUUdWaHpaMllIQjgtUFFZRTB4alhyQXFhUS13Rnp2UnJ3bGxrMWo3VGM2RkRxT0JjTVNRMUw5Q0J6bmc0MUYzWTE1M2cwdnFsbVkybTh5bnV2aTNF?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-10-21"
   }
  ]
 }
