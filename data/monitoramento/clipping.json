@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T04:21:58",
+ "atualizado_em": "2026-12-05T19:20:27",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -606,28 +606,6 @@
    "tema_proposto": null,
    "municipio_proposto": null,
    "coletado_em": "2026-09-29"
-  },
-  {
-   "id": "clip-d834193a05c74bb0",
-   "data": "2026-09-03",
-   "titulo": "Marília e região têm sete candidatos a deputado federal; veja quem são - marilianoticia.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1p3OWg4QkItTFR4VU00QkNRVVJwY3VTLU9oV0gwb3lxcktId3hmOWpqcTRaVWdBSWI5X0h2MWZ2c0pqWllRUWZtb2xVZE1jZUEyVElCSjNBa0liRnFlQTBYeVFPUjh2NWNuOERiUEJvM2w0WDV1dXBFY3pHdm1LOXNGSlR0RFJjZjJiMDhyM1pKSV90azVYY2ttWmpFODRNUU51WEdOLWRzWF93RjE1ZWc3RUF4UQ?oc=5",
-   "fonte": "marilianoticia.com.br",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-21f29b5abc787526",
-   "data": "2026-09-03",
-   "titulo": "Ihoshi diz que vai destravar contorno e duplicação da BR-153 se eleito - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1JLUXdiU1N0UUZoNVkyZ2ZKR0w5MkhjcXA2Zk93Vm5FOW5LQ0k5N1UyaVkzOWlQZ2NaVTNlMDVLVnE5UXVkemRVbUNBYWplM0FPRWdINS1YQ1pkZllLenBDSDhOMEl3cTFiZWVPazc5Z0Utb3hMYzItcURxcWs1TkdnWVBaYTVCa1BwNnQzWTVrWHNTazVuWTJqd1IzeGpxdE1oOU1yTTh1VUdXWTBmOHR0NFIzWDA?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-25"
   }
  ]
 }
