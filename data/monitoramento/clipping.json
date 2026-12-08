@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T04:15:57",
+ "atualizado_em": "2026-12-08T00:33:43",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -584,28 +584,6 @@
    "tema_proposto": "saude",
    "municipio_proposto": "marilia",
    "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-seed-002",
-   "data": "2026-09-07",
-   "titulo": "Iniciativa de Walter Ihoshi gerou mais empresas e empregos. Ele apoia a instalação do Instituto Federal em Marília",
-   "link": "https://www.jornaldopovomarilia.net/post/deputado-federal-iniciativa-de-walter-ihoshi-gerou-mais-empresas-e-empregos-ele-apoia-a-instala%C3%A7%C3%A3o",
-   "fonte": "Jornal do Povo Marília",
-   "fonte_nivel": 60,
-   "tema_proposto": "empreendedorismo",
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-32dcfbb6ab50d325",
-   "data": "2026-09-06",
-   "titulo": "Walter Ihoshi 5599 (PSD): candidato a Deputado Federal pelo SP - Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1RucU1MZm9EWDBqTnVpNjhsRG9DRnFBZ2JTekhtWDNGYXJKeG0xNGJndDZBSzdwQmJVOUplWmpaMXBOQTJqYkJUQ3l2YnRsOGhhYWVkM0s4LW9LcDBmYUNHNjlDMzM5SGVick05X0RWQkRBbzBsY1FOXzdMczdLaEkzTlp3MHV3ZXYySm9URjFlY0tzbDV5OXYwc0dkRjB1Rnc?oc=5",
-   "fonte": "Gazeta do Povo",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": null,
-   "coletado_em": "2026-09-29"
   }
  ]
 }
