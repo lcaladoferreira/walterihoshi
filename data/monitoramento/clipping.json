@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T09:59:21",
+ "atualizado_em": "2026-12-14T02:30:55",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -518,72 +518,6 @@
    "tema_proposto": null,
    "municipio_proposto": "marilia",
    "coletado_em": "2026-09-16"
-  },
-  {
-   "id": "clip-e0cbd341694d193c",
-   "data": "2026-09-14",
-   "titulo": "Walter Ihoshi se posiciona contra bets e promete defender famílias endividadas - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2xqc2VmajVmQmZzUEdnOEFCOUhIM2FIalEzREVNWUJ6dElpdktER0FyaDJtcUZYRmgyRHZiY1BOeFl5Z0owZmVXaWxvZWF0UjAwVmsxQ0dLR2ZyaGt1aXdpaG9IZEJZRGhqMnJxYktJQWl2SEtvQ191Z2R1Nkw0cDI5R3lKUWZjNENmNEZxODd1OS1MSmNwa3hRdFp0a082RllXekc2OUMzTFkwTlJYN2pEa2k?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-37ad1f3035238746",
-   "data": "2026-09-11",
-   "titulo": "Walter Ihoshi aposta em Marília como grande hub de tecnologia - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZlJkbGJfcGhPbnF1U1J5TnQ5ZTVQNXpwemhGckpsYzE1cVdPbUt2YWVaTlFWQktodVZ5Szl6RlB0TVI1U3JPQlhuNVZPeUhiWWhiakhROUM1aDFZczBJZ0U1V3FOYTZjMFVLVVlGT2JWT01NTW84eVFfRE5mS0Y5eFg0VW1DOFpQbkQ5S3RUOEl5am1YQjNPb3l1MTNHUQ?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-16"
-  },
-  {
-   "id": "clip-seed-001",
-   "data": "2026-09-11",
-   "titulo": "Prefeito Vinicius Camarinha enaltece trabalho e apoia Walter Ihoshi",
-   "link": "https://www.jornaldopovomarilia.net/post/deputado-federal-prefeito-vinicius-camarinha-enaltece-trabalho-e-apoia-walter-ihoshi",
-   "fonte": "Jornal do Povo Marília",
-   "fonte_nivel": 60,
-   "tema_proposto": "convenios",
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-a6ac46b8e91b816d",
-   "data": "2026-09-11",
-   "titulo": "Ihoshi cumpre agenda em Marília e região e recebe apoio de Vinicius - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVlSa0hLMXFBRG1wWTZSWmFKTWZOd2hBdS1vRFJSR2pRU1FjWHBza1ZqX1VSOERpcHEzY0dIc0tCOTJ6QXdZdGhVejR4YzZ6NkQyN3A4OURJQi1WMmVhRkJNX1I5NXdwM2tBajY2Nmpia0pqSHF6N0hEU21ndmQ2RWEwVVppcFFZU2dpSmk5TEMzSmF6Tm4xYndBSG02d2ZwSHZfellvbldBSTZlTjBZV2VhOA?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-00bde2fd2b0cb96a",
-   "data": "2026-09-11",
-   "titulo": "\"Temos que pensar no melhor mas se preparar para o pior\", diz Vinicius sobre alerta climático - marilianoticia.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2hQSGJFQi1abVh5MFdqQ1M3QkhhMDdkQUtMaWp2RE8xd2JILTAtMXpiQTJNdVdfb0xXQmdienphWEIwTDRBUVZYcm5JajJ5T2ZkSzhsTFhmaDBNLU5OeFNaRzlZbjJkZ3RreWdmSmp2ZnRfT01sbUpzX3JCSjNMNS1QajZTa2xQR2xwcDhLWW9xcS1NNGoxN2dWWVdIODIwX3NmQTgzcmhOTzd2SDdhOHRKSlNvVDB4Mzk4NjY2bXNLRzNs?oc=5",
-   "fonte": "marilianoticia.com.br",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
-  },
-  {
-   "id": "clip-f192867c76e0ea61",
-   "data": "2026-09-09",
-   "titulo": "Na disputa por vaga na Câmara, Ihoshi resgata pauta de remédios mais baratos - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdklZUVVYQlJCODBFMldXalcwcFNRTlAtMVJFYklnY2djRWppdHE2SGo4Y1lHbHA0NVRCNENaT21BUkV6MnZoa2RzM0FzTGhNbHVUUjVpbTdFdVVxNmZJVDRnSHhNcXB3WDV2YlpUUnM1SGlUUFVvUkE2Z0kydDkyZ244M3NhTkZEWUpaNWtUOVRrTlFjQVRrdWpTOS1yTjgxaHg4Q0FId3VDSWVJUUFpWEU0MFhQalVSTk9JQjlB?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": "saude",
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-15"
   }
  ]
 }
