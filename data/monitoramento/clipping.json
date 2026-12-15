@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T08:43:30",
+ "atualizado_em": "2026-12-15T16:48:42",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -67,6 +67,17 @@
    "tema_proposto": null,
    "municipio_proposto": null,
    "coletado_em": "2026-10-27"
+  },
+  {
+   "id": "clip-3b76256b8c0a66dd",
+   "data": "2026-10-05",
+   "titulo": "PARAPUÃ: Confira os candidatos mais votados para deputado - Folha Regional",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUFLMXRmaWp3dmJmNXpYZ3UzZ2dLa0ROWFgtRGs1ZEZLYTYtRy1taG5SMzNEVXgtTVFUcW1VaExVcUI2NGRUdGloUm8tWUIxNFpzRXlzd1dCLXVIV2p4dUkwd3pXRVAtbE5sS1RCRGJPZUh0Yjg2Ql91OXkwS3NFUC1XN0J0UUNWZVpEZFp4TFNfTzJpYjY1VUpQekduYVQ2?oc=5",
+   "fonte": "Folha Regional",
+   "fonte_nivel": 60,
+   "tema_proposto": null,
+   "municipio_proposto": null,
+   "coletado_em": "2026-12-15"
   },
   {
    "id": "clip-50dd61f84149a032",
@@ -507,17 +518,6 @@
    "tema_proposto": null,
    "municipio_proposto": "marilia",
    "coletado_em": "2026-09-18"
-  },
-  {
-   "id": "clip-f19866dde6371369",
-   "data": "2026-09-15",
-   "titulo": "Morango cravejado ganha fama e vira desejo nas redes sociais - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFlmbGZzdXlkYi02eGI4MUlGeWtoT2ZqbElHQjQ5U20tLUVrSjFSX0Vrd3ZINC05ejdXci1QTjlMRDh2Zkhxb3JjekUtLWtZXzZXZ2pLeU5DU05jcURsMWotX1ZSSWR3YU1BUWgxanBlMkk4dVFyN25YRWdOV1VhMTFvX2lEN2xBNG1BTXg3cXdVX3ZZTTktQktLSFk?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-16"
   }
  ]
 }
