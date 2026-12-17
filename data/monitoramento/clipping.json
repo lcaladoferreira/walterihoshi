@@ -1,7 +1,18 @@
 {
- "atualizado_em": "2026-12-17T03:14:51",
+ "atualizado_em": "2026-12-17T17:14:19",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
+  {
+   "id": "clip-7c68d8cf9402aa5a",
+   "data": "2026-12-16",
+   "titulo": "Walter Shindi Iihoshi: votação para deputado federal nas Eleições 2010 (SP) - Agência Sertão",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeTVsQ2djbTVXSFJDallyVk13OEZMaFFvcURvLURFTkY5MUs2YWxpbXJxYnFZNVBvT0h3WTZaUHFqUEpNN0xfQjlncVJxZmR0NVNMTW1oT29GcFRqOTZFUlhCZTZHZC1mUlVwb1NGSmNpZGxFeEJEWDh6SzNsTDJVbG5sLTdvdGhhdWM5MHNOTQ?oc=5",
+   "fonte": "Agência Sertão",
+   "fonte_nivel": 60,
+   "tema_proposto": null,
+   "municipio_proposto": null,
+   "coletado_em": "2026-12-17"
+  },
   {
    "id": "clip-26d6cbe8609f38fa",
    "data": "2026-10-13",
