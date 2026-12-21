@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T02:03:02",
+ "atualizado_em": "2026-12-21T20:17:19",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -496,28 +496,6 @@
    "tema_proposto": null,
    "municipio_proposto": "assis",
    "coletado_em": "2026-10-21"
-  },
-  {
-   "id": "clip-b8c418510005823f",
-   "data": "2026-09-21",
-   "titulo": "Walter Ihoshi destaca papel de deputado na busca por recursos para a saúde - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFpmQjBKZVdYcS1BelYxMzNQWmhZU2NrUTE4TVUwTG9jVmRQTHZ5LXJzUU5mZ01JcUNFcDZKVzRCN25SdWZvcGVUN1NmVHlmbzN3WGVLeGE4bjA5V3I4OXFtRktoWEtCR2V3WmFoSkgwOEJNajFuSTNZeDlHQTNjcTY3WTREVWZ6Y0dGUnNOVUl4RHB4UlFuWF9YbWU3dTR1dFYyd3FCTG5WdVUyczZF?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": "saude",
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-21"
-  },
-  {
-   "id": "clip-f25c3561bdfef2e2",
-   "data": "2026-09-18",
-   "titulo": "Gusttavo Lima leva multidão à abertura do rodeio; veja como foi no MN TV - marilianoticia.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHBsejRNcDlMRk1CU09nc1JYMmwtNUdpTXNEY3ZQTDhhelJvbTRsY1RuSmxodnJ2WFFtaGlRalR0cHdON2N5Q012RTJJbVE2VHhnc3JnVERXcXZSdUFmRzFoY2I3WmdjNUpvNFlYWUNkeG1yRTVVeFIyYnlnWVQxekNNSVU4QUhlTTdsUGFKNGJKMDU3WEFQcTFBdFU2dTEzNnc3YQ?oc=5",
-   "fonte": "marilianoticia.com.br",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-19"
   }
  ]
 }
