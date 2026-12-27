@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T16:52:29",
+ "atualizado_em": "2026-12-27T02:33:55",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -397,105 +397,6 @@
    "tema_proposto": null,
    "municipio_proposto": "marilia",
    "coletado_em": "2026-09-29"
-  },
-  {
-   "id": "clip-17c8239f813cbd80",
-   "data": "2026-09-27",
-   "titulo": "Walter Ihoshi acompanha Tarcísio em visitas e encontros políticos no interior - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeDZjdHJXZTZId0hVSmoxUWJxUjVzNXZyMFpHTGNyUEhGb2xXQWQtdmpXcHM3dmVGV09aVWlLX1BqckNsTEkxdy1LNGpZeWpwbmVJZE9lWmFyZnhSZ3VjUDBYbnl6TF9yMUFmczdTNlM2eG81RmNHYVBmSGlKRkdTSjdSZWYzU1F2bzZyZ0d0M2dyLWMzaVQzT1NXdklfTXdJbDJ2SHMtU05YbWlWa1FtRlJncHJnN000dmx5UFoyS2s?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-27"
-  },
-  {
-   "id": "clip-67ed9ebb24bfacea",
-   "data": "2026-09-26",
-   "titulo": "Walter Ihoshi visita Espaço Potencial e conhece atendimento a autistas - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk9LYmg3amxsVnd0VFpGVEh3WlItR1ExU0FPMG8yT3NNREFaOXo1R1NNVW40MmYxUERFSTNjQldhRTk4ZXZBZktuX3Vla3hSX2UzWUhiZS04R014eHhVay1FY2VVTHJIbWdZcVROWndCUXFWbHdYVXNyQjg0VjF5RElVTHVST0tTUmVLbmNQMWxwc0VTc0hpd2ltQXNTY2JKSlgycGh3ZUhybVRDLS1hTmhzNVk3YWs?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-26"
-  },
-  {
-   "id": "clip-05619575e3533826",
-   "data": "2026-09-25",
-   "titulo": "Saiba quem são os candidatos a deputado federal pelo PSD em SP - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRUdHE0YU5nZXFaZG5DdERHa0pDdFhUQlZXaEtIZWFZbFJaMm4yTmZaMmUyVzJjemZLdWE3OWNINmZxUWFzcnE4dGlhaHdmb2tyZW5jcXFnUHJLNjNsMnd5YU53Wm1BTDBDaTdmd29jampEZHdUUGdGamVZT3B6WEtzSW9NOGVKSmUzZ1A4M2kwaEpXazJlUEU4WUN1aE94eDA4?oc=5",
-   "fonte": "CNN Brasil",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": null,
-   "coletado_em": "2026-10-14"
-  },
-  {
-   "id": "clip-12c6ba54668c2d06",
-   "data": "2026-09-24",
-   "titulo": "Ihoshi em busca do tetra, por Mario Jun Okuhara - brasilnippou.com",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10RjI0c1JESWIwTGxwMkV2YzJyNDM0WTFURHQzVTYxUXNQX1kza1dDOTJudkVLejJwelNxcHJ5Slk2a0ZWU1czNGo2VnJ1OUNFMWxKclUzV01fVFRLNDZZbUZBRQ?oc=5",
-   "fonte": "brasilnippou.com",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": null,
-   "coletado_em": "2026-09-26"
-  },
-  {
-   "id": "clip-af693c075d0357ed",
-   "data": "2026-09-24",
-   "titulo": "Em campanha, Tarcísio acompanha obra de hospital e reúne multidão em Marília - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOel9pSzZkRFNGRC1LR3hRbnh6dmJYREdWY01KLTZrRTllMXlJb0ZKZW9zazJqM1FOUG1QSzdUM1kyLUpzSk1scHlXaEtLaV9laHhlUWpFVGZIVVF2cHNoMndEVHdtOHp3b0NiVjQ3aUdOS1VUUFd2QUxjSm1PSl9rVmx1elJDa3VWTWl3SndkV3pDZWVRS1JDbjVVSFhuOVF1S1hneHVESjlKRGJUdXlNNA?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": "saude",
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-26"
-  },
-  {
-   "id": "clip-fda36e432926a3d0",
-   "data": "2026-09-23",
-   "titulo": "Walter Ihoshi coloca hospitais e redução de impostos entre prioridades se eleito - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUhBdms4NTBVX0l4dEx6dENtd21zNlVadFd1eVotenBJWlluWjZoSWFyR1pENHpPSkxlYjR4TDFoTWtHeWF2NDRQT1pJOW13Q1BzNVB4eXJKMWpBT3RqSmh1a2l4WkdkRDYtbUxwWmhfLWhQbkpfNDgyckF1YnhvZkVobVpjaWRoS0FDd1BLQlNaVzBhSzBBU0FNd0pUTURTYmRJUzUyZlR4Mzl0S29JM3dNSVY4eGZpaVZuRTlqY2NtOVBt?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-23"
-  },
-  {
-   "id": "clip-f2079334da38b77e",
-   "data": "2026-09-23",
-   "titulo": "Walter Ihoshi (PSD) — Deputado Federal de São Paulo 2026 - tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yNzk0c2phQWtZVXQySi1UZmxtUTRRQjh6dGQ3SmV6MG0wVGU4UHU0ams4VEJha0NnUjhGeGl4N3pIeDlSTmo1MkxNSVgwNW9hTjVnUzJVZHhxaFJNTXdfbmNR?oc=5",
-   "fonte": "tmc.com.br",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "sao-paulo",
-   "coletado_em": "2026-10-12"
-  },
-  {
-   "id": "clip-d64bd0f0e678e532",
-   "data": "2026-09-23",
-   "titulo": "Na reta final da campanha para deputado estadual, Rogerinho amplia agenda regional - marilianoticia.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekE1a0lxMEticmM1b3ZTS2t1REJNMG9INlFXejh1YzZhY1JIaDRsSnJtQjgydk40bDFTV0o5aDdaWWpBR3pwNzRpRHFQMklmOVFBUG5WQVVTRDJQbndQLXBXWGIwa21CTm40OFRPbzlwODNONEd2UTVqdWxLN09GWExDUnlDZHJhcE96TXFpY1VudGJqU09SMWxqX0N2S0NxZ1NGeHBmZkU2ZThiUjN1OThuYmo5cHUtaHpOb1JfRTJWcGRaS1E?oc=5",
-   "fonte": "marilianoticia.com.br",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
-   "coletado_em": "2026-09-24"
-  },
-  {
-   "id": "clip-2ea9f014f15c760d",
-   "data": "2026-09-23",
-   "titulo": "Além de Assis: região tem mais de 30 candidatos a deputado na Eleições 2026 - Assiscity",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT09GZlhoeTNlSjlFN3dfdjZ1Skg5eHVuQ3VlRHQ0Qmh5YzEtNFNRcFZBT2RZdTYxVDdEQVJ1MnBDRnVfMTc5eDUwTzJSYjR5RVo3Z3hKRkV3RUo1R3p5RE92ZXlOYXJCMTJpQVhEUlRFYW1CbTctYkRFYXlmdTFSam1Nb09RaFBiR1l4bURRbXRxN1NiQndCQ20xN0xkb0I1SkxF?oc=5",
-   "fonte": "Assiscity",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "assis",
-   "coletado_em": "2026-10-21"
   }
  ]
 }
