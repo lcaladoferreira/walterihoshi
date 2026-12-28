@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T02:51:17",
+ "atualizado_em": "2026-12-28T21:32:42",
  "nota": "Menções coletadas automaticamente pela rotina de monitoramento (scripts/monitorar.py). Publicadas na página /clipping/ como menções da imprensa — distintas dos registros verificados do acervo.",
  "itens": [
   {
@@ -385,17 +385,6 @@
    "fonte_nivel": 60,
    "tema_proposto": null,
    "municipio_proposto": null,
-   "coletado_em": "2026-09-29"
-  },
-  {
-   "id": "clip-be13a0d429880b43",
-   "data": "2026-09-28",
-   "titulo": "“É esse japonês aqui”, brinca Tarcísio ao recomendar voto em Ihoshi - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXdYZmM4R2t2UmJzeHc2M3pSNk1xZDNXXzdMOGpqVzd5cU5UTmVwb3NhTUVBNFdXS2QxdWh3alZfQlk1TVpPSTVQeHFoZGxBSEtZWGh3cFdjSEEtbDNPYnk4OGlsN0w1bklEMGJHdzVrQVc3SU5qTHRNLTZlTVdONkg0MERYdk41SGRTajZXLWZ6M2NpaUtQTmlwajFzRWY0Y2lPc3RBdUYwYUxsTldz?oc=5",
-   "fonte": "Marília Notícia",
-   "fonte_nivel": 60,
-   "tema_proposto": null,
-   "municipio_proposto": "marilia",
    "coletado_em": "2026-09-29"
   }
  ]
